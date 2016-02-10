@@ -34,7 +34,7 @@
 7.	Wanneer vind je het niet erg om lang stil te zitten? Waarom?
 8.	Wat is daar anders aan dan wanneer je voor school lang stil zit?
 9.	Wat is er beter aan fit zijn dan lang stilzitten?
-10.	Wat doe je als je lang heb stilgezeten?
+10.	Wat doe je als je lang hebt stilgezeten?
 11.	Waar heb je behoefte aan tijdens een lange zit?
 12.	Wat heb je nodig om het aangenamer te maken?
 13.	Waarom zit je soms lang stil?
