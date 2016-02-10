@@ -1,6 +1,7 @@
 ##Flows 
 ###Fly on the wall
 Locatie bedenken > best gepaste locatie kiezen > inventariseren wanneer er veel mensen zijn > twee testmomenten uitzoeken (hoorcollege/werkcollege) > tactische plek uitzoeken om te observeren > op gekozen testmoment observeren > registreren wat ik observeer > conclusie trekken.  
+  
 
 ###Probe
 Vragen definieren > opdrachten verzinnen > bedenken hoeveel respondenten nodig zijn > materialen bepalen > boekje maken > probe uitzetten > probe resultaten ontvangen > vergelijken > conclusie trekken.  
