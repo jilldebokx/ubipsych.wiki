@@ -22,5 +22,5 @@ Beperkingen van de Q Edison:
 2. Het apparaat kan niet random afspelen.   
 
 3. Hij kan alleen aan of uit. Geen tussen opties.     
-4. Hij kan niet reageren op wat jij doet.     
+4. Hij kan niet reageren op wat jij doet.  
 5. Hij kan geen hoogte meten.
