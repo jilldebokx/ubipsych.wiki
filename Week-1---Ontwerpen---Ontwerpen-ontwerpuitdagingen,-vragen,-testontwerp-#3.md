@@ -29,7 +29,7 @@
 2.	Wat doe je om je fit te voelen?
 3.	Wat doe je tijdens het lange stilzitten?
 4.	Wat is het eerste dat je voelt als je denkt aan lang stilzitten?
-5.	Wat betekend fit zijn voor jou?
+5.	Wat betekent fit zijn voor jou?
 6.	Wanneer voel jij je fit?
 7.	Wanneer vind je het niet erg om lang stil te zitten? Waarom?
 8.	Wat is daar anders aan dan wanneer je voor school lang stil zit?
